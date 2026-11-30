@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>samir — 3D Walkable Tour</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.169.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.169.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="scene-canvas"></canvas>
+
+  <!-- Top Header & Controls -->
+  <header class="hud-top" id="hud-top">
+    <div class="brand-badge">
+      <span class="brand-dot"></span>
+      <div>
+        <h1>samir — Ground Floor</h1>
+        <p id="current-room-label">Dollhouse Overview • 88.0 m²</p>
+      </div>
+    </div>
+
+    <div class="hud-actions">
+      <button id="btn-walk" class="hud-btn" title="Enter First-Person Walk Mode">
+        <span>🚶</span>
+        <span class="label">Walk</span>
+      </button>
+      <button id="btn-dollhouse" class="hud-btn active" title="Dollhouse Overview">
+        <span>📐</span>
+        <span class="label">Dollhouse</span>
+      </button>
+      <button id="btn-roof" class="hud-btn" title="Toggle Roof & Ceilings">
+        <span>🏠</span>
+        <span class="label">Roof: OFF</span>
+      </button>
+      <button id="btn-intro" class="hud-btn" title="Replay 3D Rise Intro">
+        <span>🎬</span>
+        <span class="label">Intro</span>
+      </button>
+      <button id="btn-share" class="hud-btn share-btn" title="Copy Room Link">
+        <span>🔗</span>
+        <span class="label">Share</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Live Minimap -->
+  <div class="minimap-card" id="minimap-card" title="Live Floor Plan Position & Heading">
+    <canvas id="minimap-canvas" width="160" height="220"></canvas>
+    <div class="minimap-caption" id="minimap-room">صالة</div>
+  </div>
+
+  <!-- Virtual Joystick (Bottom-Left for Touch / Mobile) -->
+  <div id="joystick-zone" class="joystick-zone" aria-label="Walk Joystick">
+    <div id="joystick-base" class="joystick-base">
+      <div id="joystick-stick" class="joystick-stick"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Room Navigation Bar with Visited Checkmarks -->
+  <nav class="room-bar" id="room-bar" aria-label="Rooms"></nav>
+
+  <!-- Controls Hint -->
+  <footer class="hud-footer" id="hud-hint">
+    <span>Phone: Joystick to walk • Drag to look • Tap floor to walk | Desktop: WASD / Arrows + Drag</span>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
