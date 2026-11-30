@@ -1,0 +1,112 @@
+{
+  "project": "samir",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "outputDir": "blender/renders",
+  "shots": [
+    {
+      "id": "01_dollhouse_orbit",
+      "title": "Dollhouse Orbit",
+      "durationSec": 5.0,
+      "lens": 28,
+      "hideRoof": true,
+      "orbit": {
+        "center": [
+          4.0,
+          5.5,
+          0.8
+        ],
+        "radius": 13.5,
+        "height": 11.8,
+        "startAngleDeg": -135,
+        "endAngleDeg": -45
+      }
+    },
+    {
+      "id": "02_walk_living_room",
+      "title": "Walk Into Living Room (صالة)",
+      "durationSec": 5.0,
+      "lens": 24,
+      "hideRoof": false,
+      "keyframes": [
+        {
+          "time": 0.0,
+          "pos": [
+            -0.9,
+            6.72,
+            1.6
+          ],
+          "target": [
+            1.8,
+            6.72,
+            1.55
+          ]
+        },
+        {
+          "time": 2.5,
+          "pos": [
+            2.2,
+            6.6,
+            1.6
+          ],
+          "target": [
+            5.2,
+            5.8,
+            1.4
+          ]
+        },
+        {
+          "time": 5.0,
+          "pos": [
+            4.6,
+            5.85,
+            1.6
+          ],
+          "target": [
+            6.3,
+            5.45,
+            1.25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04_kitchen_dolly",
+      "title": "Kitchen Dolly (مطبخ)",
+      "durationSec": 4.0,
+      "lens": 24,
+      "hideRoof": false,
+      "keyframes": [
+        {
+          "time": 0.0,
+          "pos": [
+            5.65,
+            6.65,
+            1.5
+          ],
+          "target": [
+            6.95,
+            9.2,
+            1.15
+          ]
+        },
+        {
+          "time": 4.0,
+          "pos": [
+            5.85,
+            9.55,
+            1.4
+          ],
+          "target": [
+            7.3,
+            9.85,
+            1.05
+          ]
+        }
+      ]
+    }
+  ]
+}
